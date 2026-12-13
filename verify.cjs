@@ -135,7 +135,7 @@ for (const niva of ['niva1', 'niva2', 'niva3']) {
     }
 
     if (niva === 'niva1') {
-      const m = q.f.match(/symbolet ([A-Z][a-z]?)/);
+      const m = q.f.match(/symbolen ([A-Z][a-z]?)/);
       if (!m) kab(`${varde}: frågan utelämnar symbolen: ${q.f}`);
       else if (m[1] !== q.r) kab(`${varde}: frågan gäller ${m[1]} men svaret är ${q.r}`);
       if (q.kort !== 'namn') kab(`${varde}: brickorna ska visa namn, inte ${q.kort}`);
